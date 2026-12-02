@@ -1,0 +1,8 @@
+Task 1 :
+
+Car = input("Enter a car brand")
+if  Car == "Mercedes_Benz" :
+	print("It is my favorite car.")
+else:
+	print("It is not my favorite car.")
+
